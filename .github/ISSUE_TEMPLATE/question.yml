@@ -1,0 +1,19 @@
+name: 咨询 / 其他
+description: 使用疑问、求助或不属于 Bug / 需求的问题
+title: "[咨询] "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+      description: 描述你的疑问或想了解的事情。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息
+      description: 相关截图、使用场景等（可选）。
+    validations:
+      required: false
